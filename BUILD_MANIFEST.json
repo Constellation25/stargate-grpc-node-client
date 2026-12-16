@@ -1,0 +1,11 @@
+{
+  "node": "stargate-grpc-node-client",
+  "repo": "Constellation25/stargate-grpc-node-client",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/stargate-grpc-node-client_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 71,
+  "ts": "2026-12-16T12:58:17Z"
+}
